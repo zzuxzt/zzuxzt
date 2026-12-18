@@ -2,9 +2,9 @@
   "schema_version": 2,
   "source_url": "https://api.github.com/graphql",
   "retrieval_mode": "github-api",
-  "retrieved_at": "2026-12-17T07:21:24Z",
-  "generated_at": "2026-12-17T07:21:24Z",
-  "lastFetch": "2026-12-17T07:21:24Z",
+  "retrieved_at": "2026-12-18T06:41:16Z",
+  "generated_at": "2026-12-18T06:41:16Z",
+  "lastFetch": "2026-12-18T06:41:16Z",
   "data": {
     "rankPoints": {
       "commits": 1,
@@ -27,7 +27,7 @@
       "pullRequests": 8,
       "issues": 4,
       "followers": 33,
-      "lastFetch": "2026-12-17T07:21:24Z",
+      "lastFetch": "2026-12-18T06:41:16Z",
       "commits": 255,
       "createdRepositories": 69,
       "commitsToMyRepositories": 19,
@@ -104,7 +104,7 @@
         "name": "awesome-robot-social-navigation",
         "nameWithOwner": "Shuijing725/awesome-robot-social-navigation",
         "owner": "Shuijing725",
-        "stars": 477,
+        "stars": 478,
         "isOwn": false,
         "legacyFirstContributionCount": 1,
         "sources": [
@@ -112,13 +112,13 @@
             "year": 2026,
             "type": "commit",
             "contributionCount": 1,
-            "observedStars": 477
+            "observedStars": 478
           },
           {
             "year": 2026,
             "type": "pr",
             "contributionCount": 1,
-            "observedStars": 477
+            "observedStars": 478
           }
         ]
       },
@@ -289,7 +289,7 @@
         "name": "pedsim_ros_with_gazebo",
         "nameWithOwner": "TempleRAIL/pedsim_ros_with_gazebo",
         "owner": "TempleRAIL",
-        "stars": 90,
+        "stars": 89,
         "isOwn": false,
         "legacyFirstContributionCount": 6,
         "sources": [
@@ -297,25 +297,25 @@
             "year": 2024,
             "type": "commit",
             "contributionCount": 6,
-            "observedStars": 90
+            "observedStars": 89
           },
           {
             "year": 2023,
             "type": "commit",
             "contributionCount": 5,
-            "observedStars": 90
+            "observedStars": 89
           },
           {
             "year": 2022,
             "type": "commit",
             "contributionCount": 3,
-            "observedStars": 90
+            "observedStars": 89
           },
           {
             "year": 2024,
             "type": "pr",
             "contributionCount": 1,
-            "observedStars": 90
+            "observedStars": 89
           }
         ]
       },
@@ -705,7 +705,7 @@
     "source": {
       "provider": "GitHub GraphQL API",
       "endpoint": "https://api.github.com/graphql",
-      "fetchedAt": "2026-12-17T07:21:24Z",
+      "fetchedAt": "2026-12-18T06:41:16Z",
       "years": [
         2026,
         2025,
@@ -723,7 +723,7 @@
         {
           "year": 2026,
           "from": "2026-01-01T00:00:00Z",
-          "to": "2026-12-17T07:21:19Z",
+          "to": "2026-12-18T06:41:10Z",
           "commitRepositories": 7,
           "pullRequestRepositories": 1,
           "totalCommitContributions": 20,
